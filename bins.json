@@ -1,15 +1,15 @@
 {
   "recycling": [
-    "yes",
-    "thu"
+    "no",
+    "wed"
   ],
   "food": [
-    "yes",
-    "thu"
+    "no",
+    "wed"
   ],
   "rubbish": [
     "no",
     "wed"
   ],
-  "last_updated": "2026-12-17 10:39:59"
+  "last_updated": "2026-12-18 10:08:37"
 }
